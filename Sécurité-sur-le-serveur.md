@@ -1,0 +1,13 @@
+La sécurité sur le serveur est garanti par les dispositions suivantes :
+- Les bases de données ne sont pas accessibles depuis le port 3306
+- Les bases de données sont sécurisés par un accès mot de passe pour les connexions internes entre les machines
+- Les bases de données peuvent être vérifiées par les administrateurs via une authentification SSH par Certificat + Mot de Passe
+- Les mots de passe sont chiffrés via un hash sha256
+- Les mots de passe ne sont pas affichés en clair dans les serveurs d'authentification 
+- Les mots de passe et logins ne sont pas enregistrés dans les logs des serveurs
+- Vos dernières IP de connexion sont collectés pour garantir la sécurité et l'intégrité de nos services
+- Aucune information sur des comptes externes à Uni-Craft n'est collecté par Uni-Craft
+- Les informations de paiement que vous utilisez sur Uni-Craft sont traités par PayPal et nous n'obtenons aucune information
+- Vos cookies ne sont utilisés que par les annonceurs (Google) sur le site d'Uni-Craft
+- Nous n'utilisons et ne collectons pas vos cookies pour les sites tiers
+- Les seules informations contenus dans nos logs sont des informations de session (d'une durée maximale de 5mins)
